@@ -1,0 +1,83 @@
+{
+  "styles": [
+    {
+      "id": "toon",
+      "name": "Toon World",
+      "tagline": "Flat cartoon cast in a 3D toon world",
+      "description": "Ink-outlined cartoon characters on billboard cards inside a three.js world. A tracking camera follows the action and flies between scenes in one move, with word-by-word captions and a synthesized score and SFX. Best for history, explainers and comic true stories.",
+      "engine": "three.js + Remotion",
+      "accent": "#ffb347",
+      "poster": "/assets/toon/poster.jpg",
+      "preview": "/assets/toon/preview.mp4",
+      "tags": [
+        "3D",
+        "comedy",
+        "explainer",
+        "word captions"
+      ],
+      "looks": [
+        "ink",
+        "soft"
+      ],
+      "defaults": {
+        "voice": "am_michael",
+        "speed": 1.1,
+        "length": 60
+      },
+      "example": "emuwar",
+      "brief": "/short {id} style=ink\nBuild the short \"{title}\" in the Toon World style (3D toon engine, src/videos/emuwar as the reference build). The script is shorts/{id}/script.txt{voiceNote}. Follow .claude/skills/short/SKILL.md (camera v2, check-framing, sound step), register it as composition {composition} and render a draft to out/{composition}/draft.mp4."
+    },
+    {
+      "id": "painted",
+      "name": "Painted Drama",
+      "tagline": "Storybook historical drama, painted in code",
+      "description": "Code-painted characters (robes, tunics, beards, hats; front, back and side views; walking, pointing and kneeling) on painted depth layers. A slow parallax push, focus dissolves and inserts, serif subtitles with a gold key word, and a quiet plucked-string score. Best for legends, history and quiet dramatic moments.",
+      "engine": "Canvas painter + Remotion",
+      "accent": "#f2c35c",
+      "poster": "/assets/painted/poster.jpg",
+      "preview": "/assets/painted/preview.mp4",
+      "tags": [
+        "2D painted",
+        "drama",
+        "history",
+        "serif subtitles"
+      ],
+      "looks": [
+        "dusk"
+      ],
+      "defaults": {
+        "voice": "bm_george",
+        "speed": 1.0,
+        "length": 60
+      },
+      "example": "painted-market",
+      "brief": "Build the short \"{title}\" in the Painted Drama style (src/lib/painted: figure.ts, figureSide.ts, scenery.ts, insert.ts; src/videos/painted/PaintedTest.tsx is the reference scene). The script is shorts/{id}/script.txt{voiceNote}. Keep the story, characters and shots original. Make src/videos/{id}/, register it as composition {composition} with the voice/mix as audio, write tools/{id}_audio.py for the score + SFX, and render a draft to out/{composition}/draft.mp4."
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern 2.5D",
+      "tagline": "Flat 2D cast in a realistic, lit 3D world",
+      "description": "White round-headed ink characters with patterned bean bodies, standing in a textured, really-lit three.js world. Every scene gets its own key light plus a cool fill (low sun, club beams, window light, fluorescents), cards take that light and cast real shadows, a wide lens sits close to the faces with strong background blur, and 3D props go in their hands. Bloom, ACES and a film grade per set. No captions. Best for comic true stories.",
+      "engine": "three.js + Remotion",
+      "accent": "#ff8a3d",
+      "poster": "/assets/lantern/poster.jpg",
+      "preview": "/assets/lantern/preview.mp4",
+      "tags": [
+        "2.5D",
+        "lit 3D world",
+        "comedy",
+        "no captions"
+      ],
+      "looks": [
+        "lantern"
+      ],
+      "defaults": {
+        "voice": "am_michael",
+        "speed": 1.1,
+        "length": 60
+      },
+      "example": "scammed-soccer-lantern",
+      "brief": "Build the short \"{title}\" in the Lantern 2.5D style. Reference build: src/videos/scammedsoccer2/ (ScammedSoccerLanternShort): story.ts (camera v2, LENS 56 wide lens, DOF_K), set*.ts (one SetPiece per location, each lit with a clear key + cool fill, dense real 3D props), actor.ts (lit cards with offset shadow casters, margin round the figure, 3D hand props), cast.ts (staging; arms can reach world points), world.ts; the painter is src/videos/lantern/figure.ts, textures src/videos/lantern/tex.ts + scammedsoccer2/kit.ts. The script is shorts/{id}/script.txt{voiceNote}. Keep the story original; no captions. Make src/videos/{id}/, register it as composition {composition} with the voice/mix as audio, run scripts/check-framing.mjs, check stills at every camera key (heads/hair/arms never clipped at the card edge), then render a draft to out/{composition}/draft.mp4."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc15e"/><stop offset="1" stop-color="#ff5e7e"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#1b1820"/>
+  <!-- a woven film frame: warp threads over and under the weft -->
+  <g fill="none" stroke-linecap="round" stroke-width="5">
+    <path d="M18 14v36" stroke="url(#g)"/>
+    <path d="M32 14v36" stroke="url(#g)"/>
+    <path d="M46 14v36" stroke="url(#g)"/>
+    <path d="M12 24c8 0 8-4 14-4s8 4 12 4 8-4 14-4" stroke="#f4ede2"/>
+    <path d="M12 40c8 0 8 4 14 4s8-4 12-4 8 4 14 4" stroke="#f4ede2"/>
+  </g>
+  <g stroke="#1b1820" stroke-width="7" stroke-linecap="round"><path d="M18 21v0M46 21v0M32 43v0"/></g>
+  <g stroke="url(#g)" stroke-width="5" stroke-linecap="round"><path d="M18 18v6M46 18v6M32 40v6"/></g>
+</svg>

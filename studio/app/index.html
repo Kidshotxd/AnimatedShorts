@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Storyloom Studio</title>
+  <link rel="icon" href="/logo.svg" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <aside class="side">
+    <a class="brand" href="#/">
+      <img src="/logo.svg" alt="" width="34" height="34" />
+      <span><b>Storyloom</b><small>studio</small></span>
+    </a>
+    <nav>
+      <a href="#/" data-nav="create"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Create</a>
+      <a href="#/projects" data-nav="projects"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Projects</a>
+      <a href="#/styles" data-nav="styles"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.9 1.2-1.8-.5-1.1.1-2.2 1.3-2.2H17a4 4 0 0 0 4-4c0-5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg>Styles</a>
+      <a href="#/library" data-nav="library"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>Library</a>
+    </nav>
+    <div class="jobs" id="jobs"></div>
+    <div class="foot">Runs on this PC · free · local<br /><span>Kokoro voice · Remotion · three.js</span></div>
+  </aside>
+  <main id="view"></main>
+  <div id="toast"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

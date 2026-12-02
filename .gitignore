@@ -1,0 +1,29 @@
+# --- rebuilt on each PC ---
+node_modules/
+.venv/
+models/
+.tmp/
+out/
+__pycache__/
+*.pyc
+*.bak
+.claude/settings.local.json
+
+# --- personal shorts (not shared) ---
+src/Root.local.tsx
+src/videos/f1michaell/
+src/videos/google-fb-121m/
+src/videos/salamiheist/
+src/videos/scammedsoccer/*
+!src/videos/scammedsoccer/lensblur.ts
+tools/f1michaell_audio.py
+tools/google-fb-121m_audio.py
+tools/salamiheist_audio.py
+scripts/check-bounds-salami.mjs
+research/
+
+# scripts, voiceovers and mixes: keep only the template/test ones
+shorts/*
+!shorts/_test/
+public/shorts/*
+!public/shorts/_test/

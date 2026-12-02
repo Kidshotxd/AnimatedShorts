@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "studio", "runtimeExecutable": "npx", "runtimeArgs": ["remotion", "studio", "src/index.ts", "--port", "3123", "--no-open"], "port": 3123 },
+    { "name": "storyloom", "runtimeExecutable": "node", "runtimeArgs": ["studio/server.mjs"], "port": 4747 }
+  ]
+}
